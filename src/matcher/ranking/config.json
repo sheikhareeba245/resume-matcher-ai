@@ -1,0 +1,11 @@
+{
+  "weights": {
+    "mandatory": 0.55,
+    "preferred": 0.20,
+    "text_similarity": 0.15,
+    "experience": 0.10
+  },
+  "mandatory_skill_threshold": 0.50,
+  "score_cap": 55.0,
+  "model_version": "hybrid-v1.0"
+}
