@@ -1,0 +1,298 @@
+{
+  "python": [
+    "python",
+    "python3",
+    "py"
+  ],
+  "java": [
+    "java",
+    "java se"
+  ],
+  "javascript": [
+    "javascript",
+    "js",
+    "ecmascript"
+  ],
+  "typescript": [
+    "typescript",
+    "ts"
+  ],
+  "cpp": [
+    "c++",
+    "cpp",
+    "c plus plus"
+  ],
+  "csharp": [
+    "c#",
+    "c sharp",
+    "c-sharp"
+  ],
+  "go": [
+    "go",
+    "golang"
+  ],
+  "rust": [
+    "rust",
+    "rust lang"
+  ],
+  "php": [
+    "php",
+    "php language"
+  ],
+  "ruby": [
+    "ruby",
+    "ruby language"
+  ],
+  "swift": [
+    "swift",
+    "swift language"
+  ],
+  "kotlin": [
+    "kotlin",
+    "kt"
+  ],
+  "r": [
+    "r",
+    "r language"
+  ],
+  "scala": [
+    "scala",
+    "scala language"
+  ],
+  "dotnet": [
+    ".net",
+    "dotnet",
+    ".net framework"
+  ],
+  "sql": [
+    "sql",
+    "structured query language"
+  ],
+  "postgresql": [
+    "postgres",
+    "postgresql",
+    "psql"
+  ],
+  "mysql": [
+    "mysql",
+    "my sql"
+  ],
+  "sqlite": [
+    "sqlite",
+    "sqlite3"
+  ],
+  "mongodb": [
+    "mongodb",
+    "mongo db"
+  ],
+  "redis": [
+    "redis",
+    "redis database"
+  ],
+  "pandas": [
+    "pandas",
+    "python pandas"
+  ],
+  "numpy": [
+    "numpy",
+    "num py"
+  ],
+  "scipy": [
+    "scipy",
+    "sci py"
+  ],
+  "excel": [
+    "excel",
+    "microsoft excel",
+    "ms excel"
+  ],
+  "powerbi": [
+    "power bi",
+    "powerbi",
+    "microsoft power bi"
+  ],
+  "tableau": [
+    "tableau",
+    "tableau desktop"
+  ],
+  "spark": [
+    "apache spark",
+    "spark"
+  ],
+  "airflow": [
+    "apache airflow",
+    "airflow"
+  ],
+  "databricks": [
+    "databricks",
+    "data bricks"
+  ],
+  "scikit-learn": [
+    "scikit-learn",
+    "sklearn",
+    "scikit learn"
+  ],
+  "tensorflow": [
+    "tensorflow",
+    "tensor flow",
+    "tf"
+  ],
+  "pytorch": [
+    "pytorch",
+    "py torch",
+    "torch"
+  ],
+  "keras": [
+    "keras",
+    "keras api"
+  ],
+  "xgboost": [
+    "xgboost",
+    "xg boost"
+  ],
+  "lightgbm": [
+    "lightgbm",
+    "light gbm"
+  ],
+  "opencv": [
+    "opencv",
+    "open cv"
+  ],
+  "spacy": [
+    "spacy",
+    "spa cy"
+  ],
+  "nltk": [
+    "nltk",
+    "natural language toolkit"
+  ],
+  "transformers": [
+    "transformers",
+    "hugging face transformers"
+  ],
+  "mlflow": [
+    "mlflow",
+    "ml flow"
+  ],
+  "nodejs": [
+    "node.js",
+    "nodejs",
+    "node js"
+  ],
+  "fastapi": [
+    "fastapi",
+    "fast api"
+  ],
+  "django": [
+    "django",
+    "django framework"
+  ],
+  "flask": [
+    "flask",
+    "flask framework"
+  ],
+  "spring": [
+    "spring framework",
+    "spring boot",
+    "spring"
+  ],
+  "express": [
+    "express.js",
+    "expressjs",
+    "express"
+  ],
+  "laravel": [
+    "laravel",
+    "laravel framework"
+  ],
+  "graphql": [
+    "graphql",
+    "graph ql"
+  ],
+  "rest-api": [
+    "rest api",
+    "restful api",
+    "restful services"
+  ],
+  "react": [
+    "react",
+    "react.js",
+    "reactjs"
+  ],
+  "vue": [
+    "vue",
+    "vue.js",
+    "vue3",
+    "vuejs",
+    "vue 3"
+  ],
+  "angular": [
+    "angular",
+    "angularjs"
+  ],
+  "nextjs": [
+    "next.js",
+    "nextjs",
+    "next js"
+  ],
+  "html": [
+    "html",
+    "html5"
+  ],
+  "css": [
+    "css",
+    "css3"
+  ],
+  "tailwindcss": [
+    "tailwind css",
+    "tailwindcss"
+  ],
+  "bootstrap": [
+    "bootstrap",
+    "bootstrap css"
+  ],
+  "git": [
+    "git",
+    "git version control"
+  ],
+  "github-actions": [
+    "github actions",
+    "github action"
+  ],
+  "docker": [
+    "docker",
+    "docker containers"
+  ],
+  "kubernetes": [
+    "kubernetes",
+    "k8s"
+  ],
+  "terraform": [
+    "terraform",
+    "terraform iac"
+  ],
+  "ansible": [
+    "ansible",
+    "ansible automation"
+  ],
+  "aws": [
+    "aws",
+    "amazon web services"
+  ],
+  "azure": [
+    "azure",
+    "microsoft azure"
+  ],
+  "gcp": [
+    "gcp",
+    "google cloud platform"
+  ],
+  "linux": [
+    "linux",
+    "gnu linux"
+  ],
+  "jenkins": [
+    "jenkins",
+    "jenkins ci"
+  ]
+}
